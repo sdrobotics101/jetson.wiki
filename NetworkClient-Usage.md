@@ -31,3 +31,5 @@ double vel_x = client.get_n2m_standard_packet()->get_vel_x();
 
 ### Floating Point vs. Integer
 The `N2MStandardPacket` and `M2NStandardPacket` both take care of the conversion between floating point and integer automatically. The get and set methods use `double` as the data type for parameters and return values and all necessary conversions to `int32_t` and `uint32_t` are done by those methods.
+
+The ranges of the variables in `N2MStandardPacket` and `M2NStandardPacket` are all 16-bit range to the left of the decimal point and 16-bit precision to the right of the decimal point.
